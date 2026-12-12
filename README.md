@@ -4,7 +4,6 @@
 
 An analytical exploration of declared wealth, education, occupation, age and criminal-case counts in the Tamil Nadu Assembly Election 2026 affidavit dataset. The project combines reproducible data preparation, exploratory analysis, SQL reporting, statistical testing, unsupervised learning and an interactive dashboard.
 
-**Live dashboard:** Coming soon (Streamlit Community Cloud).
 
 ## Key findings
 
