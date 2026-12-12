@@ -1,0 +1,23 @@
+# Data Analysis
+pandas
+numpy
+openpyxl
+
+# Data Visualization
+matplotlib
+altair>=5.0
+
+# Statistical Analysis
+scipy
+
+# Machine Learning
+scikit-learn
+
+# Jupyter Notebook
+jupyter
+
+# PostgreSQL
+psycopg2-binary
+
+# Dashboard Development
+streamlit>=1.56.0

@@ -1,0 +1,230 @@
+Person_ID,Candidate Name,Party,Constituency,Cluster,Cluster_Label
+P001,Rajendran S,ADMK,Ariyalur,3,Cluster 3: more declared cases
+P002,Vaithilingam G,PMK,Jayankondam,2,"Cluster 2: older, fewer declared cases"
+P003,Saravanan P,TVK,Shozhinganallur,3,Cluster 3: more declared cases
+P004,Kamatchi J,TVK,Pallavaram,4,Cluster 4: higher net worth
+P005,Sarathkumar D,TVK,Tambaram,1,"Cluster 1: younger, lower net worth"
+P006,Thiyagarajan S,TVK,Chengalpattu,1,"Cluster 1: younger, lower net worth"
+P007,Vijayaraj B,TVK,Thiruporur,1,"Cluster 1: younger, lower net worth"
+P008,Rajasekar E,ADMK,Cheyyur,2,"Cluster 2: older, fewer declared cases"
+P010,Marie Wilson N,TVK,RK Nagar,3,Cluster 3: more declared cases
+P011,Joseph Vijay C,TVK,Perambur,4,Cluster 4: higher net worth
+P012,Babu V S,TVK,Kolathur,2,"Cluster 2: older, fewer declared cases"
+P013,Aadhav Arjuna,TVK,Villivakkam,4,Cluster 4: higher net worth
+P014,Pallavi M R,TVK,Thiru-Vi-Ka-Nagar,1,"Cluster 1: younger, lower net worth"
+P015,Rajmohan,TVK,Egmore,1,"Cluster 1: younger, lower net worth"
+P016,Vijay Damu K V,TVK,Royapuram,3,Cluster 3: more declared cases
+P017,Sekarbabu P K,DMK,Harbour,2,"Cluster 2: older, fewer declared cases"
+P018,Udhayanidhi Stalin,DMK,Chepauk-Thiruvallikeni,3,Cluster 3: more declared cases
+P019,Prabhakar J C D,TVK,Thousand Lights,2,"Cluster 2: older, fewer declared cases"
+P020,Ramkumar V K,TVK,Anna Nagar,1,"Cluster 1: younger, lower net worth"
+P021,Sabarinathan R,TVK,Virugampakkam,1,"Cluster 1: younger, lower net worth"
+P022,Arul Prakasam M,TVK,Saidapet,1,"Cluster 1: younger, lower net worth"
+P023,Anand N,TVK,T Nagar,3,Cluster 3: more declared cases
+P024,Venkataramanan P,TVK,Mylapore,1,"Cluster 1: younger, lower net worth"
+P025,Kumar R,TVK,Velachery,4,Cluster 4: higher net worth
+P026,Sunilanand,TVK,Mettuppalayam,4,Cluster 4: higher net worth
+P027,Sukumar N M,TVK,Sulur,2,"Cluster 2: older, fewer declared cases"
+P028,Kanimozhi Santhosh,TVK,Kavundampalayam,4,Cluster 4: higher net worth
+P029,Sampathkumar V,TVK,Coimbatore (North),3,Cluster 3: more declared cases
+P030,Velumani S P,ADMK,Thondamuthur,3,Cluster 3: more declared cases
+P031,Senthilbalaji V,DMK,Coimbatore (South),3,Cluster 3: more declared cases
+P032,Sri Giri Prasath K S,TVK,Singanallur,1,"Cluster 1: younger, lower net worth"
+P033,Vignesh K,TVK,Kinathukadavu,1,"Cluster 1: younger, lower net worth"
+P034,Nithyanandhan K,DMK,Pollachi,4,Cluster 4: higher net worth
+P035,Sudhakar A,DMK,Valparai,1,"Cluster 1: younger, lower net worth"
+P036,Ganesan C V,DMK,Tittakudi,2,"Cluster 2: older, fewer declared cases"
+P037,Premallatha Vijayakant,DMDK,Vriddhachalam,3,Cluster 3: more declared cases
+P038,Rajendran R,ADMK,Neyveli,4,Cluster 4: higher net worth
+P039,Mohan K,ADMK,Panruti,3,Cluster 3: more declared cases
+P040,Rajkumar B,TVK,Cuddalore,1,"Cluster 1: younger, lower net worth"
+P041,Panneerselvam M R K,DMK,Kurinjipadi,3,Cluster 3: more declared cases
+P042,Arunmozhithevan A,ADMK,Bhuvanagiri,2,"Cluster 2: older, fewer declared cases"
+P043,Thamimun Ansari M,DMK,Chidambaram,3,Cluster 3: more declared cases
+P044,Jothimani L E,VCK,Kattumannarkoil,2,"Cluster 2: older, fewer declared cases"
+P045,Anbalagan K P,ADMK,Palacodu,2,"Cluster 2: older, fewer declared cases"
+P046,Gajendran S,TVK,Pennagaram,1,"Cluster 1: younger, lower net worth"
+P047,Sowmiya Anbumani,PMK,Dharmapuri,4,Cluster 4: higher net worth
+P048,Maragatham Vetrivel,ADMK,Pappireddipatti,4,Cluster 4: higher net worth
+P049,Sampathkumar V,ADMK,Harur,3,Cluster 3: more declared cases
+P050,Ravimanoharan K,ADMK,Palani,4,Cluster 4: higher net worth
+P051,Sakkarapani R,DMK,Oddanchatram,2,"Cluster 2: older, fewer declared cases"
+P052,Periasamy I,DMK,Athoor,3,Cluster 3: more declared cases
+P053,Ayyanar R,TVK,Nilakkottai,1,"Cluster 1: younger, lower net worth"
+P054,Natham Viswanathan R,ADMK,Natham,2,"Cluster 2: older, fewer declared cases"
+P055,Senthilkumar I P,DMK,Dindigul,4,Cluster 4: higher net worth
+P056,Saminathan T,DMK,Vedasandur,4,Cluster 4: higher net worth
+P057,Vijay Balaji M,TVK,Erode (East),1,"Cluster 1: younger, lower net worth"
+P058,Ananth Moghan K K,TVK,Erode (West),1,"Cluster 1: younger, lower net worth"
+P059,Shanmugan D,TVK,Modakkurichi,4,Cluster 4: higher net worth
+P061,Karuppanan K C,ADMK,Bhavani,2,"Cluster 2: older, fewer declared cases"
+P062,Haribaskar P,ADMK,Anthiyur,1,"Cluster 1: younger, lower net worth"
+P063,Sengottaiyan K A,TVK,Gobichettipalayam,3,Cluster 3: more declared cases
+P064,Tamilselvi V P,TVK,Bhavanisagar,2,"Cluster 2: older, fewer declared cases"
+P065,Vasanthavel G R,DMK,Ulundurpettai,2,"Cluster 2: older, fewer declared cases"
+P066,Karthikeyan K,DMK,Rishivandiyam,4,Cluster 4: higher net worth
+P067,Rakesh R,ADMK,Sankarapuram,1,"Cluster 1: younger, lower net worth"
+P068,Arul Vignesh C,TVK,Kallakurichi,1,"Cluster 1: younger, lower net worth"
+P069,Harish M,TVK,Alandur,1,"Cluster 1: younger, lower net worth"
+P070,Thennarasu K,TVK,Sriperumbudur,1,"Cluster 1: younger, lower net worth"
+P071,Munirathinam J,TVK,Uthiramerur,4,Cluster 4: higher net worth
+P072,Ranjithkumar R V,TVK,Kancheepuram,4,Cluster 4: higher net worth
+P073,Thalavai Sundaram N,ADMK,Kanniyakumari,3,Cluster 3: more declared cases
+P074,Austin,DMK,Nagercoil,2,"Cluster 2: older, fewer declared cases"
+P075,Tharahai Cuthbert,INC,Colachal,2,"Cluster 2: older, fewer declared cases"
+P076,Chellaswamy R,CPI(M),Padmanabhapuram,2,"Cluster 2: older, fewer declared cases"
+P077,Praveen T T,INC,Vilavancode,3,Cluster 3: more declared cases
+P078,Rajesh Kumar S,INC,Killiyoor,3,Cluster 3: more declared cases
+P079,Elango R,DMK,Aravakurichi,2,"Cluster 2: older, fewer declared cases"
+P081,Sathya M,TVK,Krishnarayapuram,1,"Cluster 1: younger, lower net worth"
+P082,Suriyanur. A. Chandran,DMK,Kulithalai,2,"Cluster 2: older, fewer declared cases"
+P083,Elaiyaraja N,TVK,Uthangarai,1,"Cluster 1: younger, lower net worth"
+P084,Govindarasan E C,ADMK,Bargur,3,Cluster 3: more declared cases
+P085,Mukundhan P,TVK,Krishnagiri,1,"Cluster 1: younger, lower net worth"
+P086,Srinivasan P S,DMK,Veppanahalli,1,"Cluster 1: younger, lower net worth"
+P087,Balakrishnareddy P,ADMK,Hosur,4,Cluster 4: higher net worth
+P088,Ramachandran T,CPI,Thalli,3,Cluster 3: more declared cases
+P089,Viswanathan P,INC,Melur,2,"Cluster 2: older, fewer declared cases"
+P090,Karthikeyan S,TVK,Madurai East,3,Cluster 3: more declared cases
+P091,Karuppaiah M V,TVK,Sholavandan,2,"Cluster 2: older, fewer declared cases"
+P092,Kallanai A,TVK,Madurai North,1,"Cluster 1: younger, lower net worth"
+P093,Gopison M M,TVK,Madurai South,1,"Cluster 1: younger, lower net worth"
+P094,Madhar Badhurudeen S,TVK,Madurai Central,1,"Cluster 1: younger, lower net worth"
+P095,Thangapandi S R,TVK,Madurai West,3,Cluster 3: more declared cases
+P096,Nirmalkumar R,TVK,Thiruparankundram,4,Cluster 4: higher net worth
+P097,Manimaran M,DMK,Thirumangalam,2,"Cluster 2: older, fewer declared cases"
+P098,Vijay M,TVK,Usilampatti,1,"Cluster 1: younger, lower net worth"
+P099,Senthilselvan R,DMK,Sirkazhi,2,"Cluster 2: older, fewer declared cases"
+P100,Jamal Mohamed Younoos Y N,INC,Mayiladuthurai,1,"Cluster 1: younger, lower net worth"
+P101,Nivedha M Murugan,DMK,Poompuhar,2,"Cluster 2: older, fewer declared cases"
+P102,Jawahirullah M H,DMK,Nagapattinam,3,Cluster 3: more declared cases
+P103,Latha T,CPI(M),Kilvelur,1,"Cluster 1: younger, lower net worth"
+P104,Manian O S,ADMK,Vedaranyam,2,"Cluster 2: older, fewer declared cases"
+P105,Logesh Tamilselvan D,TVK,Rasipuram,1,"Cluster 1: younger, lower net worth"
+P106,Chandrasekar P,TVK,Senthamangalam,1,"Cluster 1: younger, lower net worth"
+P107,Dilip C S,TVK,Namakkal,1,"Cluster 1: younger, lower net worth"
+P108,Sekar S,ADMK,Paramathivelur,2,"Cluster 2: older, fewer declared cases"
+P109,Arunraj K G,TVK,Tiruchengodu,4,Cluster 4: higher net worth
+P110,Vijayalakshmi C,TVK,Kumarapalayam,1,"Cluster 1: younger, lower net worth"
+P111,Sivakumar K,TVK,Perambalur,1,"Cluster 1: younger, lower net worth"
+P112,Sivasankar S S,DMK,Kunnam,3,Cluster 3: more declared cases
+P113,Subramanian N,TVK,Gandarvakkottai,2,"Cluster 2: older, fewer declared cases"
+P115,Muthuraja V,DMK,Pudukkottai,4,Cluster 4: higher net worth
+P116,Regupathy S,DMK,Thirumayam,2,"Cluster 2: older, fewer declared cases"
+P117,Siva V Meyyanathan,DMK,Alangudi,2,"Cluster 2: older, fewer declared cases"
+P118,Mohamed Farvas J,TVK,Aranthangi,1,"Cluster 1: younger, lower net worth"
+P119,Kathiravan K K,DMK,Paramakudi,1,"Cluster 1: younger, lower net worth"
+P120,Rajeev,TVK,Tiruvadanai,1,"Cluster 1: younger, lower net worth"
+P121,Katharbatcha Muthuramalingam,DMK,Ramanathapuram,3,Cluster 3: more declared cases
+P122,Rajakannappan R S,DMK,Mudhukulathur,2,"Cluster 2: older, fewer declared cases"
+P123,Gandhiraj V,TVK,Arakkonam,3,Cluster 3: more declared cases
+P124,Kapil G,TVK,Sholinghur,1,"Cluster 1: younger, lower net worth"
+P125,Thahira,TVK,Ranipet,1,"Cluster 1: younger, lower net worth"
+P126,Sukumar S M,ADMK,Arcot,4,Cluster 4: higher net worth
+P127,Nallathambi A,ADMK,Gangavalli,3,Cluster 3: more declared cases
+P128,Jayasankaran A P,ADMK,Attur,3,Cluster 3: more declared cases
+P129,Usharani P,ADMK,Yercaud,4,Cluster 4: higher net worth
+P130,Mani R,ADMK,Omalur,3,Cluster 3: more declared cases
+P131,Venkatachalam G,ADMK,Mettur,3,Cluster 3: more declared cases
+P132,Edappadi Palaniswami K,ADMK,Edappadi,3,Cluster 3: more declared cases
+P133,Vetrivel S,ADMK,Sankari,3,Cluster 3: more declared cases
+P134,Lakshmanan S,TVK,Salem (West),4,Cluster 4: higher net worth
+P135,Sivakumar K,TVK,Salem (North),2,"Cluster 2: older, fewer declared cases"
+P136,Vijay Tamilan Parthiban A,TVK,Salem (South),4,Cluster 4: higher net worth
+P137,Palanivel M S,TVK,Veerapandi,4,Cluster 4: higher net worth
+P138,Prabhu T K,TVK,Karaikudi,1,"Cluster 1: younger, lower net worth"
+P139,Seenivasa Sethupathy R,TVK,Tiruppattur,1,"Cluster 1: younger, lower net worth"
+P140,Kulanthai Rani A,TVK,Sivaganga,2,"Cluster 2: older, fewer declared cases"
+P141,Elangovan D,TVK,Manamadurai,1,"Cluster 1: younger, lower net worth"
+P142,Dhilipan Jaishankar,ADMK,Sankarankovil,1,"Cluster 1: younger, lower net worth"
+P143,Raja E,DMK,Vasudevanallur,1,"Cluster 1: younger, lower net worth"
+P144,Rajendran T M,DMK,Kadayanallur,2,"Cluster 2: older, fewer declared cases"
+P145,Kalai Kathiravan,DMK,Tenkasi,1,"Cluster 1: younger, lower net worth"
+P146,Paul Manoj Pandian,DMK,Alangulam,3,Cluster 3: more declared cases
+P147,Govi. Chezhiaan,DMK,Thiruvidaimarudur,3,Cluster 3: more declared cases
+P148,Vinoth,TVK,Kumbakonam,3,Cluster 3: more declared cases
+P149,Shahjahan A M,IUML,Papanasam,3,Cluster 3: more declared cases
+P150,Durai. Chandrasekaran,DMK,Thiruvaiyaru,2,"Cluster 2: older, fewer declared cases"
+P151,Vijaysaravanan R,TVK,Thanjavur,1,"Cluster 1: younger, lower net worth"
+P152,Vaithilingam R,DMK,Orathanadu,3,Cluster 3: more declared cases
+P153,Annadurai K,DMK,Pattukkottai,3,Cluster 3: more declared cases
+P154,Ashokkumar N,DMK,Peravurani,2,"Cluster 2: older, fewer declared cases"
+P155,Bhojarajan M,BJP,Udhagamandalam,2,"Cluster 2: older, fewer declared cases"
+P156,Dhravidamani M,DMK,Gudalur,3,Cluster 3: more declared cases
+P157,Raju M,DMK,Coonoor,2,"Cluster 2: older, fewer declared cases"
+P158,Maharajan A,DMK,Andipatti,3,Cluster 3: more declared cases
+P159,Sabari Iyngaran G,TVK,Periyakulam,1,"Cluster 1: younger, lower net worth"
+P160,Panneerselvam O,DMK,Bodinayakanur,2,"Cluster 2: older, fewer declared cases"
+P161,Jeganathmishra pla,TVK,Cumbum,4,Cluster 4: higher net worth
+P162,Vijayakumar S,TVK,Gummidipoondi,2,"Cluster 2: older, fewer declared cases"
+P163,Ravi M S,TVK,Ponneri,2,"Cluster 2: older, fewer declared cases"
+P164,Hari G,ADMK,Thiruttani,3,Cluster 3: more declared cases
+P165,Arunkumar T,TVK,Thiruvallur,1,"Cluster 1: younger, lower net worth"
+P166,Prakasam R,TVK,Poonamallee,1,"Cluster 1: younger, lower net worth"
+P167,Ramesh Kumar R,TVK,Avadi,2,"Cluster 2: older, fewer declared cases"
+P168,Rhevanth Charan,TVK,Maduravoyal,1,"Cluster 1: younger, lower net worth"
+P169,Balamurugan G,TVK,Ambattur,1,"Cluster 1: younger, lower net worth"
+P170,Vijayprabhu M L,TVK,Madavaram,1,"Cluster 1: younger, lower net worth"
+P171,Senthil Kumar N,TVK,Thiruvottiyur,1,"Cluster 1: younger, lower net worth"
+P172,Marimuthu K,CPI,Thiruthuraipoondi,2,"Cluster 2: older, fewer declared cases"
+P173,Kamaraj S,AMMK,Mannargudi,2,"Cluster 2: older, fewer declared cases"
+P174,Kalaivanan Poondi K,DMK,Thiruvarur,2,"Cluster 2: older, fewer declared cases"
+P175,Kamaraj R,ADMK,Nannilam,3,Cluster 3: more declared cases
+P176,Markandayan G V,DMK,Vilathikulam,4,Cluster 4: higher net worth
+P177,Srinath,TVK,Thoothukudi,2,"Cluster 2: older, fewer declared cases"
+P178,Anitha R Radhakrishnan,DMK,Tiruchendur,3,Cluster 3: more declared cases
+P179,Saravanan G,TVK,Srivaikuntam,1,"Cluster 1: younger, lower net worth"
+P180,Mathanraja P,TVK,Ottapidaram,1,"Cluster 1: younger, lower net worth"
+P181,karunanithi K,DMK,Kovilpatti,3,Cluster 3: more declared cases
+P182,Kathiravan R,TVK,Manapparai,1,"Cluster 1: younger, lower net worth"
+P183,Ramesh,TVK,Srirangam,1,"Cluster 1: younger, lower net worth"
+P184,Nehru K N,DMK,Thiruchirappalli (West),2,"Cluster 2: older, fewer declared cases"
+P186,Vijaykumar S,TVK,Thiruverumbur,3,Cluster 3: more declared cases
+P187,Leemarose Martin,ADMK,Lalgudi,4,Cluster 4: higher net worth
+P188,Kathiravan S,DMK,Manachanallur,3,Cluster 3: more declared cases
+P189,Vignesh M,TVK,Musiri,1,"Cluster 1: younger, lower net worth"
+P190,Ravisankar M,TVK,Thuraiyur,1,"Cluster 1: younger, lower net worth"
+P191,Murughan R S,TVK,Tirunelveli,4,Cluster 4: higher net worth
+P192,Esakki Subaya,ADMK,Ambasamudram,4,Cluster 4: higher net worth
+P193,Abdul Wahab M,DMK,Palayamkottai,3,Cluster 3: more declared cases
+P194,Reddiarpatti V Narayanan,TVK,Nanguneri,2,"Cluster 2: older, fewer declared cases"
+P195,Sathish Christopher,TVK,Radhapuram,1,"Cluster 1: younger, lower net worth"
+P196,Syed Farooq Basha SSB,IUML,Vaniyambadi,2,"Cluster 2: older, fewer declared cases"
+P197,Vilwanathan A C,DMK,Ambur,3,Cluster 3: more declared cases
+P198,Veeramani K C,ADMK,Jolarpet,3,Cluster 3: more declared cases
+P199,Thirupathi N,TVK,Tirupattur,2,"Cluster 2: older, fewer declared cases"
+P200,Sathyabama P,ADMK,Dharapuram,3,Cluster 3: more declared cases
+P201,Nataraj NSN,ADMK,Kangayam,4,Cluster 4: higher net worth
+P202,Kamali S,TVK,Avanashi,1,"Cluster 1: younger, lower net worth"
+P203,Sathyabama V,TVK,Tiruppur (North),2,"Cluster 2: older, fewer declared cases"
+P204,Balamurugan S,TVK,Tiruppur (South),3,Cluster 3: more declared cases
+P205,Ramkumar K,TVK,Palladam,1,"Cluster 1: younger, lower net worth"
+P206,Jayakumar M,DMK,Udumalaipettai,1,"Cluster 1: younger, lower net worth"
+P207,Jayaramakrishnan R,DMK,Madathukulam,2,"Cluster 2: older, fewer declared cases"
+P208,Velu S,ADMK,Chengam,2,"Cluster 2: older, fewer declared cases"
+P209,Velu E V,DMK,Tiruvannamalai,2,"Cluster 2: older, fewer declared cases"
+P210,Ramachandran S,ADMK,Kilpennathur,2,"Cluster 2: older, fewer declared cases"
+P211,Agri Krishnamurthy S S,ADMK,Kalasapakkam,2,"Cluster 2: older, fewer declared cases"
+P212,Abishek R,TVK,Polur,1,"Cluster 1: younger, lower net worth"
+P213,Jayasudha L,ADMK,Arani,4,Cluster 4: higher net worth
+P214,Mukkur N Subramanian,ADMK,Cheyyar,3,Cluster 3: more declared cases
+P215,Ambethkumar S,DMK,Vandavasi,3,Cluster 3: more declared cases
+P216,Sudhakar M,TVK,Katpadi,3,Cluster 3: more declared cases
+P217,Vinoth Kannan M M,TVK,Vellore,1,"Cluster 1: younger, lower net worth"
+P218,Velazhagan D,ADMK,Anaikattu,3,Cluster 3: more declared cases
+P219,Thenral Kumar E,TVK,Kilvaithinankuppam,1,"Cluster 1: younger, lower net worth"
+P220,Sindu K,TVK,Gudiyattam,1,"Cluster 1: younger, lower net worth"
+P221,Ganeshkumar A,PMK,Gingee,4,Cluster 4: higher net worth
+P222,Shanmugam C VE,ADMK,Mailam,3,Cluster 3: more declared cases
+P223,Vanni Arasu,VCK,Tindivanam,3,Cluster 3: more declared cases
+P224,Gowtham D,DMK,Vanar,1,"Cluster 1: younger, lower net worth"
+P225,Lakshmanan R,DMK,Viluppuram,4,Cluster 4: higher net worth
+P226,Sivakumar C,PMK,Vikravandi,3,Cluster 3: more declared cases
+P227,Palanisamy S,ADMK,Tirukkoyilur,3,Cluster 3: more declared cases
+P228,Jegadeshwari K,TVK,Rajapalayam,1,"Cluster 1: younger, lower net worth"
+P229,Karthik A,TVK,Srivilliputhur,1,"Cluster 1: younger, lower net worth"
+P230,Kadarkarairaj A,DMK,Sattur,2,"Cluster 2: older, fewer declared cases"
+P231,Keerthana S,TVK,Sivakasi,1,"Cluster 1: younger, lower net worth"
+P232,Selvam P,TVK,Virudhunagar,1,"Cluster 1: younger, lower net worth"
+P233,Ramachandran K K S S R,DMK,Aruppukkottai,2,"Cluster 2: older, fewer declared cases"
+P234,Thangam Thenarasu,DMK,Tiruchuli,4,Cluster 4: higher net worth

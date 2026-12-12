@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Excel temporary lock files
+~$*.xlsx
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment credentials
+.env.*
+!.env.example
